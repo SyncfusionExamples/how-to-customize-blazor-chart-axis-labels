@@ -52,4 +52,4 @@ Open the URL displayed in the terminal after the application starts.
 
 **Documentation**: https://help.syncfusion.com/chart-sdk/blazor/charts/axis-customization
 
-**Example**: https://blazor.syncfusion.com/demos/chart/multiple-axis?theme=fluent2
+**Online example**: https://blazor.syncfusion.com/demos/chart/multiple-axis?theme=fluent2
